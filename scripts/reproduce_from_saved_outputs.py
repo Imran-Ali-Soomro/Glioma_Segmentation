@@ -39,12 +39,12 @@ TEMPLATE = PKG / "manuscript" / "main_template.tex"
 if not TEMPLATE.exists():
     # The manuscript text is not distributed with this release: verify the saved results and print the headline numbers.
     A3 = json.loads((REV / "outputs_slide" / "A3_COMPARISON.json").read_text())["P2_unw"]
-    HU = json.loads((REV / "outputs_slide" / "H_RESULTS_UTILITY.json").read_text())["P2"]
+    HU = json.loads((REV / "outputs_slide" / "H155_RESULTS_UTILITY.json").read_text())["P2"]
     d, h = A3["paired_diff_T_minus_M"], HU["paired_diff_T_minus_M"]
     print("Manuscript text not distributed: printing the headline numbers from the saved result files.")
     print("Development cohort, primary protocol P2 (KEEP = 0):")
     print(f"  typed {A3['T_mean_util']:+.4f}, monolithic {A3['M_mean_util']:+.4f}, typed - monolithic {d[0]:+.4f} (95% CI {d[1]:+.4f} to {d[2]:+.4f})")
-    print("Reserved cohort, P2:")
+    print("Reserved cohort (155 time points), P2:")
     print(f"  typed {HU['T_mean_util']:+.4f}, monolithic {HU['M_mean_util']:+.4f}, typed - monolithic {h[0]:+.4f} (95% CI {h[1]:+.4f} to {h[2]:+.4f})")
     sys.exit(0)
 shutil.copy2(TEMPLATE, REV / "main_template.tex")

@@ -190,16 +190,16 @@
   "neg_du": -136109.0
  },
  "res": {
-  "net_min": -0.0032955165689330045,
-  "net_max": 0.001750581719283554,
+  "net_min": -0.0026040333242096265,
+  "net_max": 0.001668047417159332,
   "n_net_excl0": 1,
-  "regions_min": 1605,
-  "regions_max": 1835,
-  "n_defined": 49,
-  "n_undefined": 1,
-  "T_acted": 418.0,
-  "M_acted": 385.6,
-  "T_ben": 234.8,
-  "T_harm": 152.2
+  "regions_min": 1819,
+  "regions_max": 2062,
+  "n_defined": 50,
+  "n_undefined": 0,
+  "T_acted": 479.6,
+  "M_acted": 449.6,
+  "T_ben": 270.4,
+  "T_harm": 172.2
  }
 }

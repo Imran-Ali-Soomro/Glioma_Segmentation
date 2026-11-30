@@ -1,5 +1,6 @@
 {
  "source": "MU-Glioma-Post, TCIA version 1 (updated 2025-03-21); counts taken from the local copy of the release",
+ "patients": 203,
  "timepoint_folders_in_release": 596,
  "timepoints_with_label": 594,
  "timepoints_without_label_file": [
@@ -9,13 +10,17 @@
  "development": {
   "patients": 153,
   "labelled_timepoints": 439,
-  "analysed": 439
+  "analysed": 439,
+  "timepoints_without_candidate_region": 4,
+  "candidate_regions_sliding_window": 4787
  },
  "reserved": {
   "patients": 50,
   "labelled_timepoints": 155,
-  "analysed": 140,
-  "labelled_but_not_analysed": [
+  "analysed": 155,
+  "patients_with_a_candidate_region": 50,
+  "converted_in_round_1": 140,
+  "converted_in_round_2": [
    "PatientID_0003_Timepoint_2",
    "PatientID_0029_Timepoint_1",
    "PatientID_0032_Timepoint_1",
@@ -32,8 +37,25 @@
    "PatientID_0162_Timepoint_6",
    "PatientID_0207_Timepoint_2"
   ],
-  "reason": "never converted to nnU-Net input: the conversion script excluded the cases of data/held_out_test_set.json (superseded case-level test list dated 2026-08-03, defined from label composition)"
+  "note": "the round-2 time points were absent from the round-1 network inputs because the conversion script excluded the cases of a superseded case-level test list; they were converted, checked and evaluated under amendment A4",
+  "candidate_regions_per_network": {
+   "sliding_window": {
+    "network0": 1819,
+    "network1": 2062,
+    "network2": 1896,
+    "network3": 1929,
+    "network4": 1974
+   },
+   "tiled": {
+    "network0": 7784,
+    "network1": 4879,
+    "network2": 8571,
+    "network3": 5319,
+    "network4": 8418
+   }
+  },
+  "labelled_but_not_analysed": []
  },
- "total_analysed": 579,
- "total_labelled_not_analysed": 15
+ "total_analysed": 594,
+ "total_labelled_not_analysed": 0
 }

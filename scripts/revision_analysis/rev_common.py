@@ -19,7 +19,7 @@ from sklearn.preprocessing import StandardScaler
 
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1])); from mriseg_paths import P as _P, CODE as _CODE  # noqa: E402
 REPO = _P(r"")
-REV = _P("Paper1_Revision/revision_analysis")
+REV = _P("Paper1_Revision2/revision_analysis")
 VARIANT = os.environ.get("REV_VARIANT", "slide")          # "slide" = primary (Gaussian sliding window); "tiled" = as-submitted pipeline
 OUT = REV / ("outputs_slide" if VARIANT == "slide" else "outputs")
 OUT.mkdir(parents=True, exist_ok=True)

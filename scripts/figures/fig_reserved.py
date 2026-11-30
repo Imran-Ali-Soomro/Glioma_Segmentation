@@ -13,8 +13,8 @@ from figcommon import OUT, save  # noqa
 from revstyle import *  # noqa
 
 set_style()
-HU = json.loads((OUT / "H_RESULTS_UTILITY.json").read_text())
-HD = json.loads((OUT / "H_RESULTS_DICE_HD95.json").read_text())
+HU = json.loads((OUT / "H155_RESULTS_UTILITY.json").read_text())
+HD = json.loads((OUT / "H155_RESULTS_DICE_HD95.json").read_text())
 
 fig, axs = plt.subplots(2, 2, figsize=(FIG_W, 5.9), gridspec_kw={"hspace": 0.62, "wspace": 0.38})
 

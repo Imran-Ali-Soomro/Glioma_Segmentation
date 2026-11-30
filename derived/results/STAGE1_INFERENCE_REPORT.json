@@ -1,0 +1,303 @@
+{
+ "control_cases": {
+  "0": [
+   "PatientID_0037_Timepoint_1",
+   "PatientID_0088_Timepoint_1",
+   "PatientID_0162_Timepoint_1"
+  ],
+  "1": [
+   "PatientID_0055_Timepoint_1",
+   "PatientID_0055_Timepoint_6",
+   "PatientID_0074_Timepoint_2"
+  ],
+  "2": [
+   "PatientID_0032_Timepoint_3",
+   "PatientID_0086_Timepoint_1",
+   "PatientID_0088_Timepoint_2"
+  ],
+  "3": [
+   "PatientID_0008_Timepoint_6",
+   "PatientID_0034_Timepoint_3",
+   "PatientID_0109_Timepoint_3"
+  ],
+  "4": [
+   "PatientID_0019_Timepoint_6",
+   "PatientID_0037_Timepoint_2",
+   "PatientID_0157_Timepoint_4"
+  ]
+ },
+ "equivalence": {
+  "sliding|fold0|PatientID_0037_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 8,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold0|PatientID_0088_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 11,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold0|PatientID_0162_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 13,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold0|PatientID_0037_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 69,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold0|PatientID_0088_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 32,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold0|PatientID_0162_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 71,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold1|PatientID_0055_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 23,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold1|PatientID_0055_Timepoint_6": {
+   "same_regions": true,
+   "n_regions": 9,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold1|PatientID_0074_Timepoint_2": {
+   "same_regions": true,
+   "n_regions": 12,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold1|PatientID_0055_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 33,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold1|PatientID_0055_Timepoint_6": {
+   "same_regions": true,
+   "n_regions": 34,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold1|PatientID_0074_Timepoint_2": {
+   "same_regions": true,
+   "n_regions": 37,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold2|PatientID_0032_Timepoint_3": {
+   "same_regions": true,
+   "n_regions": 8,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold2|PatientID_0086_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 4,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold2|PatientID_0088_Timepoint_2": {
+   "same_regions": true,
+   "n_regions": 13,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold2|PatientID_0032_Timepoint_3": {
+   "same_regions": true,
+   "n_regions": 26,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold2|PatientID_0086_Timepoint_1": {
+   "same_regions": true,
+   "n_regions": 46,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold2|PatientID_0088_Timepoint_2": {
+   "same_regions": true,
+   "n_regions": 46,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold3|PatientID_0008_Timepoint_6": {
+   "same_regions": true,
+   "n_regions": 8,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold3|PatientID_0034_Timepoint_3": {
+   "same_regions": true,
+   "n_regions": 8,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold3|PatientID_0109_Timepoint_3": {
+   "same_regions": true,
+   "n_regions": 16,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold3|PatientID_0008_Timepoint_6": {
+   "same_regions": true,
+   "n_regions": 55,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold3|PatientID_0034_Timepoint_3": {
+   "same_regions": true,
+   "n_regions": 35,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold3|PatientID_0109_Timepoint_3": {
+   "same_regions": true,
+   "n_regions": 28,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold4|PatientID_0019_Timepoint_6": {
+   "same_regions": true,
+   "n_regions": 7,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold4|PatientID_0037_Timepoint_2": {
+   "same_regions": true,
+   "n_regions": 6,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "sliding|fold4|PatientID_0157_Timepoint_4": {
+   "same_regions": true,
+   "n_regions": 10,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold4|PatientID_0019_Timepoint_6": {
+   "same_regions": true,
+   "n_regions": 50,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold4|PatientID_0037_Timepoint_2": {
+   "same_regions": true,
+   "n_regions": 51,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  },
+  "tiled|fold4|PatientID_0157_Timepoint_4": {
+   "same_regions": true,
+   "n_regions": 65,
+   "max_abs_mean_prob_diff": 0.0,
+   "max_abs_decoder_mean_diff": 0.0,
+   "differing_predicted_voxels": 0
+  }
+ },
+ "new_regions": {
+  "sliding|fold0": {
+   "previous_regions": 1605,
+   "new_regions": 214,
+   "total": 1819,
+   "cases_with_masks": 155
+  },
+  "tiled|fold0": {
+   "previous_regions": 6839,
+   "new_regions": 945,
+   "total": 7784,
+   "cases_with_masks": 155
+  },
+  "sliding|fold1": {
+   "previous_regions": 1835,
+   "new_regions": 227,
+   "total": 2062,
+   "cases_with_masks": 155
+  },
+  "tiled|fold1": {
+   "previous_regions": 4355,
+   "new_regions": 524,
+   "total": 4879,
+   "cases_with_masks": 155
+  },
+  "sliding|fold2": {
+   "previous_regions": 1677,
+   "new_regions": 219,
+   "total": 1896,
+   "cases_with_masks": 155
+  },
+  "tiled|fold2": {
+   "previous_regions": 7621,
+   "new_regions": 950,
+   "total": 8571,
+   "cases_with_masks": 155
+  },
+  "sliding|fold3": {
+   "previous_regions": 1697,
+   "new_regions": 232,
+   "total": 1929,
+   "cases_with_masks": 155
+  },
+  "tiled|fold3": {
+   "previous_regions": 4698,
+   "new_regions": 621,
+   "total": 5319,
+   "cases_with_masks": 155
+  },
+  "sliding|fold4": {
+   "previous_regions": 1740,
+   "new_regions": 234,
+   "total": 1974,
+   "cases_with_masks": 155
+  },
+  "tiled|fold4": {
+   "previous_regions": 7525,
+   "new_regions": 893,
+   "total": 8418,
+   "cases_with_masks": 155
+  }
+ }
+}

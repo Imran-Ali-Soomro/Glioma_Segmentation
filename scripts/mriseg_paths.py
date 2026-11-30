@@ -19,11 +19,11 @@ WORK = Path(os.environ.get("MRISEG_WORK", PKG / "work"))
 
 def P(rel=""):
     parts = [x for x in re.split(r"[\\/]+", str(rel)) if x]
-    if parts[:2] == ["Paper1_Revision", "revision_analysis"]:
+    if parts[:2] == ["Paper1_Revision2", "revision_analysis"]:
         base, parts = WORK / "revision_analysis", parts[2:]
-    elif parts[:2] == ["Paper1_Revision", "DiscoverCV_Revision1_Overleaf"]:
+    elif parts[:2] == ["Paper1_Revision2", "Overleaf_R2"]:
         base, parts = WORK / "manuscript", parts[2:]
-    elif parts[:1] == ["Paper1_Revision"]:
+    elif parts[:1] == ["Paper1_Revision2"]:
         base, parts = WORK / "submission", parts[1:]
     elif parts[:2] == ["figures", "scripts"]:
         base, parts = CODE / "figures", parts[2:]

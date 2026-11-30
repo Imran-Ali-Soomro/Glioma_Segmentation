@@ -32,7 +32,7 @@ from oof_predict_and_extract import (  # noqa: E402
 )
 from nnunetv2.training.dataloading.nnunet_dataset import nnUNetDatasetBlosc2  # noqa: E402
 
-OUT_ROOT = _P("Paper1_Revision/revision_analysis") / "outputs"
+OUT_ROOT = _P("Paper1_Revision2/revision_analysis") / "outputs"
 
 
 @torch.no_grad()
@@ -79,7 +79,7 @@ def main():
     ap.add_argument("--fold", type=int, required=True)
     ap.add_argument("--infer", choices=["tiled", "sliding"], default="tiled")
     args = ap.parse_args()
-    out_root = (_P("Paper1_Revision/revision_analysis") / ("outputs_slide" if args.infer == "sliding" else "outputs"))
+    out_root = (_P("Paper1_Revision2/revision_analysis") / ("outputs_slide" if args.infer == "sliding" else "outputs"))
     fold = args.fold
 
     pre = NNUNET_DATA / "nnUNet_preprocessed" / DATASET

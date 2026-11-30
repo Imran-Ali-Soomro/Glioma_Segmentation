@@ -1,0 +1,558 @@
+{
+ "cases": {
+  "PatientID_0003_Timepoint_2": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    143,
+    172,
+    134
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "PatientID_0029_Timepoint_1": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    139,
+    168,
+    140
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0032_Timepoint_1": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    138,
+    170,
+    131
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0032_Timepoint_6": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    141,
+    168,
+    131
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0034_Timepoint_5": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    140,
+    174,
+    130
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0041_Timepoint_2": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    142,
+    155,
+    130
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0043_Timepoint_1": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    145,
+    166,
+    136
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0074_Timepoint_3": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    136,
+    179,
+    144
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0089_Timepoint_3": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    142,
+    168,
+    134
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0089_Timepoint_6": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    143,
+    169,
+    134
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0147_Timepoint_1": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    141,
+    158,
+    138
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0157_Timepoint_5": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    136,
+    169,
+    132
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0162_Timepoint_4": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    140,
+    169,
+    145
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0162_Timepoint_6": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    142,
+    169,
+    144
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "PatientID_0207_Timepoint_2": {
+   "shape": [
+    240,
+    240,
+    155
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "five_files_consistent": true,
+   "geometry_found_in_converted_cases": true,
+   "label_values": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pass": true,
+   "preprocessed_shape": [
+    4,
+    135,
+    178,
+    130
+   ],
+   "preprocessed_label_values": [
+    -1,
+    0,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "checks": {
+  "1_to_3": {
+   "failed_cases": []
+  },
+  "4_preprocessing_equivalence": {
+   "PatientID_0037_Timepoint_1": {
+    "shape_equal": true,
+    "max_abs_image_difference": 0.0,
+    "differing_label_voxels": 0
+   },
+   "PatientID_0088_Timepoint_1": {
+    "shape_equal": true,
+    "max_abs_image_difference": 0.0,
+    "differing_label_voxels": 0
+   },
+   "PatientID_0162_Timepoint_1": {
+    "shape_equal": true,
+    "max_abs_image_difference": 0.0,
+    "differing_label_voxels": 0
+   },
+   "PatientID_0079_Timepoint_1": {
+    "shape_equal": true,
+    "max_abs_image_difference": 0.0,
+    "differing_label_voxels": 0
+   },
+   "PatientID_0085_Timepoint_1": {
+    "shape_equal": true,
+    "max_abs_image_difference": 0.0,
+    "differing_label_voxels": 0
+   }
+  }
+ }
+}

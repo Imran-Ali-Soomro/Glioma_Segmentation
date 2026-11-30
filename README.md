@@ -61,10 +61,22 @@ Author-side helper scripts (manuscript and response preparation, submission pack
 
 ## Cohort reconciliation
 
-The TCIA release (version 1) has 203 patients and 596 time-point folders, 594 with a label file. This study analyses 579 of them: 439
-development time points (two development time points, PatientID_0187 Timepoint_3 and PatientID_0191 Timepoint_1, have no label file) and
-140 reserved time points. The reserved patients have 155 labelled time points; 15 of them were never converted to nnU-Net input because the conversion script excluded
-the cases of a superseded case-level test list. They are listed, with the counts, in `COHORT_RECONCILIATION.json`.
+The TCIA release (version 1) has 203 patients and 596 time-point folders, 594 with a label file; all 594 are analysed: 439 development
+time points and 155 reserved time points. The two development time points without a label file (PatientID_0187 Timepoint_3 and
+PatientID_0191 Timepoint_1) account for the difference to 596. Fifteen reserved time points that had not been converted to nnU-Net input
+in the first revision were added in the second revision (`COHORT_RECONCILIATION.json`).
+
+## Second revision
+
+The rules of the two analyses added in the second revision were written before they were run (`protocol/REVISION2_PROTOCOL.md`).
+
+* Completion of the reserved cohort: `stage1_prepare.py`, `stage1_infer.py`, `stage1_evaluate.py check6`, `stage1_evaluate.py full155`
+  (with `REV_VARIANT=slide` and `tiled`), `stage1_compare.py`. Results: `derived/results/*H155_*`, `STAGE1_*`.
+* Expected-utility rule on predicted voxel shares: `stage2_voxel_share.py dev`, then `stage2_voxel_share.py reserved`.
+  Results: `derived/results/slide_S2_VOXSHARE_*`.
+* Patient sets behind the Dice values: `r23_dice_patient_sets.py`.
+* `stage1_prepare.py` reads the list of the 15 added time points from the first-revision reconciliation file of the authors' project
+  tree; the same list is given as `reserved.converted_in_round_2` in `COHORT_RECONCILIATION.json`.
 
 `REV_VARIANT=slide` (default) selects the primary sliding-window pipeline; `REV_VARIANT=tiled` selects the as-submitted pipeline.
 

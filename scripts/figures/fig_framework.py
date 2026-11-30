@@ -92,7 +92,7 @@ def down(y, gap=GAP):
 
 T, R = TEAL_LIGHT, BEIGE
 y = pair(y, ("Development", "153 patients\n439 cases,\nfive patient-\ngrouped folds", T, TEAL_DARK),
-         ("Reserved", "50 patients\n140 cases,\nevaluated once\nat the end", R, "#7A4A22"))
+         ("Reserved", "50 patients\n155 cases,\ninference with\nfrozen models", R, "#7A4A22"))
 y = down(y)
 y = pair(y, ("Base network $f$", "trained on folds\n$\\neq f$; scores only\nfold-$f$ patients", TEAL_PALE, CHARCOAL),
          ("Five base networks", "each scores every\nreserved case\n(inference only)", TEAL_PALE, CHARCOAL))
